@@ -1,0 +1,93 @@
+.calculator {
+    max-inline-size: 35rem;
+    /* height: 40rem; */
+    /* max-block-size: 44rem; */
+    /* border-radius: 10px; */
+    overflow: hidden;
+    box-shadow: 0px 3px 6px 0px rgba(0, 0, 0, 0.15), 0px 2px 4px 0px rgba(0, 0, 0, 0.12);
+}
+.outputscreen {
+    font-size: 2rem;
+    text-align: end;
+    height: 200px;
+    background-color: #424c52;
+    color: #ffffff;
+    padding-block-start: 0.25rem;
+    padding-block-end: 0.25rem;
+    padding-inline-end: 2rem;
+    padding: 50px;
+}
+.keys {
+    display: grid;
+    /* display: inline; */
+    border: none;
+    grid-template-columns: repeat(4, 1fr);
+    border-radius: 20px, 20px, 20px, 20px;
+    /* gap: 1px; */
+    /* background-color: hsl(208, 24%, 74%); */
+    /* background-color: aquamarine; */
+    background-color: #424c52;
+
+}
+.keyoperator {
+    /* background-color: hsl(208, 25%, 86%); */
+    background-color: aquamarine;
+    padding: 40px;
+    /* border-radius: 7px; */
+
+}
+.keyoperator:active {
+    background-color: hsl(208, 24%, 80%);
+}
+.key {
+    /* border: none; */
+    background-color: aquamarine;
+    /* border-radius: 7px; */
+    padding: 40px;
+    padding-block-start: 1rem;
+    padding-block-start: 1rem;
+    padding-inline-start: 1rem;
+    padding-inline-end: 1rem;
+    font-size: 1.5rem;
+}
+.keyenter {
+    /* border-radius: 7px; */
+    grid-column: 4/5;
+    grid-row: 2/span 4;
+    /* background-color: hsl(357, 100%, 72%); */
+    background-color: aquamarine;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.5);
+}
+.key:active,
+.key:focus {
+    box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.3);
+    outline: none;
+}
+#plus {
+    border-radius: 45px 0px 0px 0px;
+}
+#divide {
+    border-radius: 0px 45px 0px 0px;
+}
+
+/* .divide {
+    grid-column: 4/5;
+    grid-row: span 2;
+} */
+/* table {
+    border: 2px solid yellow;
+    width: 77px;
+    height: 100px;
+
+ 
+
+}
+   /* .dis {
+        width: 77px;
+        height: 44px;
+        border: 4px solid yellow;
+    } */
+/* td {
+    padding: 44px;
+    border: 4px solid black;
+}  */
